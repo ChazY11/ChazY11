@@ -42,9 +42,19 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-[Public repositories](https://github.com/ChazY11?tab=repositories) · [Public merged pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
+**6** public original project repositories · **466** stars across those repositories
 
-*Public activity statistics populate after the first successful workflow run.*
+**Primary languages by repository:** JavaScript (2) · Python (2) · PowerShell (1)
+
+**Recently updated merged public pull requests**
+
+- [gfx2hlsl: refuse a scalar ALU source list shorter than the table template uses](https://github.com/R0Y00/Xbox2Windows/pull/2515) — `R0Y00/Xbox2Windows`
+- [tests: assert the expected count in the four hand-written operand refusals](https://github.com/R0Y00/Xbox2Windows/pull/2506) — `R0Y00/Xbox2Windows`
+- [startup: name why s&#95;getpc&#95;b64 is refused instead of reporting the mnemonic alone](https://github.com/R0Y00/Xbox2Windows/pull/2484) — `R0Y00/Xbox2Windows`
+- [startup: refuse a short operand list in four single-body handlers](https://github.com/R0Y00/Xbox2Windows/pull/2396) — `R0Y00/Xbox2Windows`
+- [startup: refuse a short operand list in the scalar ALU handlers](https://github.com/R0Y00/Xbox2Windows/pull/2469) — `R0Y00/Xbox2Windows`
+
+[Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
 
 ---
