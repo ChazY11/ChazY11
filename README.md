@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**6** public original project repositories · **466** stars across those repositories
+**8** public original project repositories · **480** stars across those repositories
 
-**Primary languages by repository:** JavaScript (2) · Python (2) · PowerShell (1)
+**Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [gfx2hlsl: refuse a scalar ALU source list shorter than the table template uses](https://github.com/R0Y00/Xbox2Windows/pull/2515) — `R0Y00/Xbox2Windows`
-- [tests: assert the expected count in the four hand-written operand refusals](https://github.com/R0Y00/Xbox2Windows/pull/2506) — `R0Y00/Xbox2Windows`
-- [startup: name why s&#95;getpc&#95;b64 is refused instead of reporting the mnemonic alone](https://github.com/R0Y00/Xbox2Windows/pull/2484) — `R0Y00/Xbox2Windows`
-- [startup: refuse a short operand list in four single-body handlers](https://github.com/R0Y00/Xbox2Windows/pull/2396) — `R0Y00/Xbox2Windows`
-- [startup: refuse a short operand list in the scalar ALU handlers](https://github.com/R0Y00/Xbox2Windows/pull/2469) — `R0Y00/Xbox2Windows`
+- [Programme round 32: /trials states what it can prove (8 -&gt; 9 verdicts)](https://github.com/ChazY11/medradar/pull/90) — `ChazY11/medradar`
+- [Programme round 31: the export ignored the page&#x27;s row cap (2090 -&gt; 1290 ms)](https://github.com/ChazY11/medradar/pull/89) — `ChazY11/medradar`
+- [Programme round 30 (self-audit): a 76-second outage nobody could see](https://github.com/ChazY11/medradar/pull/88) — `ChazY11/medradar`
+- [Programme round 29: CPU per request (and three instrument bugs)](https://github.com/ChazY11/medradar/pull/87) — `ChazY11/medradar`
+- [Programme round 28: the export path hid 787 ms behind an unphased block](https://github.com/ChazY11/medradar/pull/86) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
