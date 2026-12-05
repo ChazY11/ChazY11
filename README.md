@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **480** stars across those repositories
+**8** public original project repositories · **494** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [Programme round 32: /trials states what it can prove (8 -&gt; 9 verdicts)](https://github.com/ChazY11/medradar/pull/90) — `ChazY11/medradar`
-- [Programme round 31: the export ignored the page&#x27;s row cap (2090 -&gt; 1290 ms)](https://github.com/ChazY11/medradar/pull/89) — `ChazY11/medradar`
-- [Programme round 30 (self-audit): a 76-second outage nobody could see](https://github.com/ChazY11/medradar/pull/88) — `ChazY11/medradar`
-- [Programme round 29: CPU per request (and three instrument bugs)](https://github.com/ChazY11/medradar/pull/87) — `ChazY11/medradar`
-- [Programme round 28: the export path hid 787 ms behind an unphased block](https://github.com/ChazY11/medradar/pull/86) — `ChazY11/medradar`
+- [Round 96: nightly warms the store cache (first check 10.2 s -&gt; 2.7 s)](https://github.com/ChazY11/medradar/pull/173) — `ChazY11/medradar`
+- [Round 95: store-side cache keyed to the database fingerprint (11.7 s -&gt; 2.4 s)](https://github.com/ChazY11/medradar/pull/172) — `ChazY11/medradar`
+- [Round 94: the checker was throttled by the site it checks (80-86 -&gt; 90 items, -32% time)](https://github.com/ChazY11/medradar/pull/171) — `ChazY11/medradar`
+- [Offsite backup: the small state is out, the databases cannot ride a 15 KB/s link](https://github.com/ChazY11/medradar/pull/170) — `ChazY11/medradar`
+- [Round 92b: /compare gets the twelfth trail (12/12)](https://github.com/ChazY11/medradar/pull/169) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
