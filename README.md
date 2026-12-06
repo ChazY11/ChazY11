@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **494** stars across those repositories
+**8** public original project repositories · **499** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [Round 96: nightly warms the store cache (first check 10.2 s -&gt; 2.7 s)](https://github.com/ChazY11/medradar/pull/173) — `ChazY11/medradar`
-- [Round 95: store-side cache keyed to the database fingerprint (11.7 s -&gt; 2.4 s)](https://github.com/ChazY11/medradar/pull/172) — `ChazY11/medradar`
-- [Round 94: the checker was throttled by the site it checks (80-86 -&gt; 90 items, -32% time)](https://github.com/ChazY11/medradar/pull/171) — `ChazY11/medradar`
-- [Offsite backup: the small state is out, the databases cannot ride a 15 KB/s link](https://github.com/ChazY11/medradar/pull/170) — `ChazY11/medradar`
-- [Round 92b: /compare gets the twelfth trail (12/12)](https://github.com/ChazY11/medradar/pull/169) — `ChazY11/medradar`
+- [S-127: openFDA sub-sources become separate ledger rows; K-46 investigated, not papered over](https://github.com/ChazY11/medradar/pull/242) — `ChazY11/medradar`
+- [S-126: latency measured only on disclosures published after monitoring began](https://github.com/ChazY11/medradar/pull/241) — `ChazY11/medradar`
+- [docs: reset --hard for line endings cost a round of edits](https://github.com/ChazY11/medradar/pull/240) — `ChazY11/medradar`
+- [S-125: the sweep now reports its own freshness, and the gate notices a stopped radar](https://github.com/ChazY11/medradar/pull/239) — `ChazY11/medradar`
+- [docs: K-47 - 502s are proxy timeouts under load, measured 20/20 clean when idle](https://github.com/ChazY11/medradar/pull/238) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
