@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **499** stars across those repositories
+**8** public original project repositories · **500** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [S-127: openFDA sub-sources become separate ledger rows; K-46 investigated, not papered over](https://github.com/ChazY11/medradar/pull/242) — `ChazY11/medradar`
-- [S-126: latency measured only on disclosures published after monitoring began](https://github.com/ChazY11/medradar/pull/241) — `ChazY11/medradar`
-- [docs: reset --hard for line endings cost a round of edits](https://github.com/ChazY11/medradar/pull/240) — `ChazY11/medradar`
-- [S-125: the sweep now reports its own freshness, and the gate notices a stopped radar](https://github.com/ChazY11/medradar/pull/239) — `ChazY11/medradar`
-- [docs: K-47 - 502s are proxy timeouts under load, measured 20/20 clean when idle](https://github.com/ChazY11/medradar/pull/238) — `ChazY11/medradar`
+- [S-137b: the view child builds its own snapshot (the fallback was a second path to the same outage)](https://github.com/ChazY11/medradar/pull/264) — `ChazY11/medradar`
+- [S-137 (hardening 9/30): the map is computed in a child process too](https://github.com/ChazY11/medradar/pull/263) — `ChazY11/medradar`
+- [S-136 (hardening 8/30): the snapshot is built in a child process, so serving never holds the GIL](https://github.com/ChazY11/medradar/pull/262) — `ChazY11/medradar`
+- [S-135 (hardening 7/30): the snapshot comes off disk in 2.6 s instead of being rebuilt in 35](https://github.com/ChazY11/medradar/pull/261) — `ChazY11/medradar`
+- [S-134c (hardening 6/30): a cold map build waits its budget, then hands off](https://github.com/ChazY11/medradar/pull/260) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
