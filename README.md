@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [S-137b: the view child builds its own snapshot (the fallback was a second path to the same outage)](https://github.com/ChazY11/medradar/pull/264) — `ChazY11/medradar`
-- [S-137 (hardening 9/30): the map is computed in a child process too](https://github.com/ChazY11/medradar/pull/263) — `ChazY11/medradar`
-- [S-136 (hardening 8/30): the snapshot is built in a child process, so serving never holds the GIL](https://github.com/ChazY11/medradar/pull/262) — `ChazY11/medradar`
-- [S-135 (hardening 7/30): the snapshot comes off disk in 2.6 s instead of being rebuilt in 35](https://github.com/ChazY11/medradar/pull/261) — `ChazY11/medradar`
-- [S-134c (hardening 6/30): a cold map build waits its budget, then hands off](https://github.com/ChazY11/medradar/pull/260) — `ChazY11/medradar`
+- [S-170: MHRA - the C network&#x27;s first non-US regulator](https://github.com/ChazY11/medradar/pull/309) — `ChazY11/medradar`
+- [S-169: the sweep script was broken since round 167; capability audit for rounds 151-160](https://github.com/ChazY11/medradar/pull/308) — `ChazY11/medradar`
+- [S-165/167: PMA decisions become events; the cross-source company index lands in a table](https://github.com/ChazY11/medradar/pull/307) — `ChazY11/medradar`
+- [S-164: a source that says no is BLOCKED (with what it needs), not DEGRADED](https://github.com/ChazY11/medradar/pull/303) — `ChazY11/medradar`
+- [S-163: tier patent relevance instead of dropping it (84 registry / 38 keyword / 128 unverified)](https://github.com/ChazY11/medradar/pull/302) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
