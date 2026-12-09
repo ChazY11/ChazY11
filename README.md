@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **500** stars across those repositories
+**8** public original project repositories · **501** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [S-170: MHRA - the C network&#x27;s first non-US regulator](https://github.com/ChazY11/medradar/pull/309) — `ChazY11/medradar`
-- [S-169: the sweep script was broken since round 167; capability audit for rounds 151-160](https://github.com/ChazY11/medradar/pull/308) — `ChazY11/medradar`
-- [S-165/167: PMA decisions become events; the cross-source company index lands in a table](https://github.com/ChazY11/medradar/pull/307) — `ChazY11/medradar`
-- [S-164: a source that says no is BLOCKED (with what it needs), not DEGRADED](https://github.com/ChazY11/medradar/pull/303) — `ChazY11/medradar`
-- [S-163: tier patent relevance instead of dropping it (84 registry / 38 keyword / 128 unverified)](https://github.com/ChazY11/medradar/pull/302) — `ChazY11/medradar`
+- [ENG-217: caught up beats the clock (OPERATIONAL 11 to 13)](https://github.com/ChazY11/medradar/pull/366) — `ChazY11/medradar`
+- [ENG-216: ask the upstream for one row (caught up / behind / probe failed)](https://github.com/ChazY11/medradar/pull/365) — `ChazY11/medradar`
+- [docs(s215): 510k and PMA are fully caught up - DEGRADED measured the wall clock](https://github.com/ChazY11/medradar/pull/364) — `ChazY11/medradar`
+- [ENG-214: one day of grace so the status badge stops flickering](https://github.com/ChazY11/medradar/pull/363) — `ChazY11/medradar`
+- [ENG-213: the window is the source&#x27;s measured rhythm (3 of 4 predicted flips confirmed)](https://github.com/ChazY11/medradar/pull/362) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
