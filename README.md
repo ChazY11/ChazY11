@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [ENG-217: caught up beats the clock (OPERATIONAL 11 to 13)](https://github.com/ChazY11/medradar/pull/366) — `ChazY11/medradar`
-- [ENG-216: ask the upstream for one row (caught up / behind / probe failed)](https://github.com/ChazY11/medradar/pull/365) — `ChazY11/medradar`
-- [docs(s215): 510k and PMA are fully caught up - DEGRADED measured the wall clock](https://github.com/ChazY11/medradar/pull/364) — `ChazY11/medradar`
-- [ENG-214: one day of grace so the status badge stops flickering](https://github.com/ChazY11/medradar/pull/363) — `ChazY11/medradar`
-- [ENG-213: the window is the source&#x27;s measured rhythm (3 of 4 predicted flips confirmed)](https://github.com/ChazY11/medradar/pull/362) — `ChazY11/medradar`
+- [agent: an interrupted round still leaves a usage row (27 rounds produced 2)](https://github.com/ChazY11/medradar/pull/445) — `ChazY11/medradar`
+- [docs(radar): R17 in the ledger, plus the deploy that reverted a merged feature](https://github.com/ChazY11/medradar/pull/446) — `ChazY11/medradar`
+- [feat(watchlist): a saved direction filters the feed, and a typo fails closed](https://github.com/ChazY11/medradar/pull/444) — `ChazY11/medradar`
+- [agent: demand finish&#95;round before the budget ends - five rounds closed zero times](https://github.com/ChazY11/medradar/pull/442) — `ChazY11/medradar`
+- [docs(radar): R15/R16 in the ledger](https://github.com/ChazY11/medradar/pull/443) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
