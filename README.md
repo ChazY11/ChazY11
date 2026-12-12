@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [evo(90): 补 stall&#95;audit 结构性步骤与真停摆同轮共存](https://github.com/ChazY11/medradar/pull/699) — `ChazY11/medradar`
-- [fix(ops): compare the frontier the lane would store, not the raw feed head](https://github.com/ChazY11/medradar/pull/698) — `ChazY11/medradar`
-- [feat(ops): how many days behind each feed is - found=0 must mean one thing](https://github.com/ChazY11/medradar/pull/696) — `ChazY11/medradar`
-- [fix(ops): the 40 days was the backfill date, not our detection lag - R108 headline wrong](https://github.com/ChazY11/medradar/pull/691) — `ChazY11/medradar`
-- [fix(intel): upsert has three outcomes - verified must not crash the leads lane](https://github.com/ChazY11/medradar/pull/693) — `ChazY11/medradar`
+- [evo(335): 修research&#95;pages：证据表名缺失时不再重复判空](https://github.com/ChazY11/medradar/pull/836) — `ChazY11/medradar`
+- [evo(288): 修research&#95;pages：证据表名缺失时不再显示空code](https://github.com/ChazY11/medradar/pull/834) — `ChazY11/medradar`
+- [evo(283): 修research&#95;pages：证据来源表名未转义前先判空](https://github.com/ChazY11/medradar/pull/833) — `ChazY11/medradar`
+- [evo(273): 修research.py：函件事实按product&#95;id精确匹配](https://github.com/ChazY11/medradar/pull/832) — `ChazY11/medradar`
+- [evo(269): 补 classify&#95;failure：5xx 大写标记也要归 upstream](https://github.com/ChazY11/medradar/pull/831) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
