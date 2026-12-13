@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [evo(335): 修research&#95;pages：证据表名缺失时不再重复判空](https://github.com/ChazY11/medradar/pull/836) — `ChazY11/medradar`
-- [evo(288): 修research&#95;pages：证据表名缺失时不再显示空code](https://github.com/ChazY11/medradar/pull/834) — `ChazY11/medradar`
-- [evo(283): 修research&#95;pages：证据来源表名未转义前先判空](https://github.com/ChazY11/medradar/pull/833) — `ChazY11/medradar`
-- [evo(273): 修research.py：函件事实按product&#95;id精确匹配](https://github.com/ChazY11/medradar/pull/832) — `ChazY11/medradar`
-- [evo(269): 补 classify&#95;failure：5xx 大写标记也要归 upstream](https://github.com/ChazY11/medradar/pull/831) — `ChazY11/medradar`
+- [evo(598): 补 #790：原件链接拒绝主机名中的零宽字符伪装](https://github.com/ChazY11/medradar/pull/958) — `ChazY11/medradar`
+- [evo(594): 补 #790：原件链接拒绝主机名中的百分号编码伪装](https://github.com/ChazY11/medradar/pull/957) — `ChazY11/medradar`
+- [evo(593): 补 #790：原件链接拒绝主机名内嵌空白伪装](https://github.com/ChazY11/medradar/pull/956) — `ChazY11/medradar`
+- [evo(592): 补 #790：原件链接拒绝主机名尾部点伪装](https://github.com/ChazY11/medradar/pull/955) — `ChazY11/medradar`
+- [evo(591): 补 #790：原件链接拒绝主机名大小写伪装](https://github.com/ChazY11/medradar/pull/954) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
