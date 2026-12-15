@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [evo(598): 补 #790：原件链接拒绝主机名中的零宽字符伪装](https://github.com/ChazY11/medradar/pull/958) — `ChazY11/medradar`
-- [evo(594): 补 #790：原件链接拒绝主机名中的百分号编码伪装](https://github.com/ChazY11/medradar/pull/957) — `ChazY11/medradar`
-- [evo(593): 补 #790：原件链接拒绝主机名内嵌空白伪装](https://github.com/ChazY11/medradar/pull/956) — `ChazY11/medradar`
-- [evo(592): 补 #790：原件链接拒绝主机名尾部点伪装](https://github.com/ChazY11/medradar/pull/955) — `ChazY11/medradar`
-- [evo(591): 补 #790：原件链接拒绝主机名大小写伪装](https://github.com/ChazY11/medradar/pull/954) — `ChazY11/medradar`
+- [evo(910): census：对比词「另外」不得单独把两个数判为说清](https://github.com/ChazY11/medradar/pull/1101) — `ChazY11/medradar`
+- [evo(884): 日报：TREO 召回不再被标成「新披露」](https://github.com/ChazY11/medradar/pull/1099) — `ChazY11/medradar`
+- [fix(radar): graph.summary() 走 snapshot&#95;cached —— 修 /api/radar/health 超时 / 502](https://github.com/ChazY11/medradar/pull/1093) — `ChazY11/medradar`
+- [fix(radar): a clinical-statistics marker matches a whole word, not a substring](https://github.com/ChazY11/medradar/pull/1091) — `ChazY11/medradar`
+- [docs(ops): 验收脚本加第 30 条：K 号批文页也要有「份公开研究记录」](https://github.com/ChazY11/medradar/pull/1090) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
