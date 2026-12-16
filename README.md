@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **501** stars across those repositories
+**8** public original project repositories · **476** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [evo(910): census：对比词「另外」不得单独把两个数判为说清](https://github.com/ChazY11/medradar/pull/1101) — `ChazY11/medradar`
-- [evo(884): 日报：TREO 召回不再被标成「新披露」](https://github.com/ChazY11/medradar/pull/1099) — `ChazY11/medradar`
-- [fix(radar): graph.summary() 走 snapshot&#95;cached —— 修 /api/radar/health 超时 / 502](https://github.com/ChazY11/medradar/pull/1093) — `ChazY11/medradar`
-- [fix(radar): a clinical-statistics marker matches a whole word, not a substring](https://github.com/ChazY11/medradar/pull/1091) — `ChazY11/medradar`
-- [docs(ops): 验收脚本加第 30 条：K 号批文页也要有「份公开研究记录」](https://github.com/ChazY11/medradar/pull/1090) — `ChazY11/medradar`
+- [evo(1001): 日报：召回事件不再归入「新披露」并补测试](https://github.com/ChazY11/medradar/pull/1114) — `ChazY11/medradar`
+- [evo(984): census：无对比词时两个数不得判为说清，补边界测试](https://github.com/ChazY11/medradar/pull/1113) — `ChazY11/medradar`
+- [evo(983): census：对比词「不是/而非」补边界测试](https://github.com/ChazY11/medradar/pull/1112) — `ChazY11/medradar`
+- [evo(979): 研究记录页：非 FDA 主机原因不再写成「主机未通过核验」](https://github.com/ChazY11/medradar/pull/1110) — `ChazY11/medradar`
+- [evo(954): 研究记录页：事件编号原因不再写成主机未核验](https://github.com/ChazY11/medradar/pull/1108) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
