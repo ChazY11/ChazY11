@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [evo(1001): 日报：召回事件不再归入「新披露」并补测试](https://github.com/ChazY11/medradar/pull/1114) — `ChazY11/medradar`
-- [evo(984): census：无对比词时两个数不得判为说清，补边界测试](https://github.com/ChazY11/medradar/pull/1113) — `ChazY11/medradar`
-- [evo(983): census：对比词「不是/而非」补边界测试](https://github.com/ChazY11/medradar/pull/1112) — `ChazY11/medradar`
-- [evo(979): 研究记录页：非 FDA 主机原因不再写成「主机未通过核验」](https://github.com/ChazY11/medradar/pull/1110) — `ChazY11/medradar`
-- [evo(954): 研究记录页：事件编号原因不再写成主机未核验](https://github.com/ChazY11/medradar/pull/1108) — `ChazY11/medradar`
+- [fix(research): always label company-level normalized paper matches](https://github.com/ChazY11/medradar/pull/1233) — `ChazY11/medradar`
+- [feat(research): match longer subsidiary company names against paper companies](https://github.com/ChazY11/medradar/pull/1232) — `ChazY11/medradar`
+- [feat(health): expose last&#95;success&#95;check&#95;at in critical&#95;sources](https://github.com/ChazY11/medradar/pull/1231) — `ChazY11/medradar`
+- [feat(research): link device research detail back to /research?kind=device](https://github.com/ChazY11/medradar/pull/1230) — `ChazY11/medradar`
+- [fix(crossref): strip JATS markup from titles and container titles](https://github.com/ChazY11/medradar/pull/1229) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
