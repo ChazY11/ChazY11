@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [fix(research): always label company-level normalized paper matches](https://github.com/ChazY11/medradar/pull/1233) — `ChazY11/medradar`
-- [feat(research): match longer subsidiary company names against paper companies](https://github.com/ChazY11/medradar/pull/1232) — `ChazY11/medradar`
-- [feat(health): expose last&#95;success&#95;check&#95;at in critical&#95;sources](https://github.com/ChazY11/medradar/pull/1231) — `ChazY11/medradar`
-- [feat(research): link device research detail back to /research?kind=device](https://github.com/ChazY11/medradar/pull/1230) — `ChazY11/medradar`
-- [fix(crossref): strip JATS markup from titles and container titles](https://github.com/ChazY11/medradar/pull/1229) — `ChazY11/medradar`
+- [fix(research): discovery-date window for acquisition, licensing and corporate events](https://github.com/ChazY11/medradar/pull/1287) — `ChazY11/medradar`
+- [fix(research): manual device reports include resolved product name in title](https://github.com/ChazY11/medradar/pull/1286) — `ChazY11/medradar`
+- [fix(research): use discovery-date window for safety&#95;event and regulatory&#95;approval candidates](https://github.com/ChazY11/medradar/pull/1285) — `ChazY11/medradar`
+- [fix(research): kind-tab 全部 count ignores active event type filter](https://github.com/ChazY11/medradar/pull/1284) — `ChazY11/medradar`
+- [fix(vendors): sanitize Philips/Draeger text helpers](https://github.com/ChazY11/medradar/pull/1283) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
