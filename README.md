@@ -40,17 +40,17 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **476** stars across those repositories
+**8** public original project repositories · **463** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
 **Recently updated merged public pull requests**
 
-- [fix(research): discovery-date window for acquisition, licensing and corporate events](https://github.com/ChazY11/medradar/pull/1287) — `ChazY11/medradar`
-- [fix(research): manual device reports include resolved product name in title](https://github.com/ChazY11/medradar/pull/1286) — `ChazY11/medradar`
-- [fix(research): use discovery-date window for safety&#95;event and regulatory&#95;approval candidates](https://github.com/ChazY11/medradar/pull/1285) — `ChazY11/medradar`
-- [fix(research): kind-tab 全部 count ignores active event type filter](https://github.com/ChazY11/medradar/pull/1284) — `ChazY11/medradar`
-- [fix(vendors): sanitize Philips/Draeger text helpers](https://github.com/ChazY11/medradar/pull/1283) — `ChazY11/medradar`
+- [feat(flagship-002): TriClip G4 frontend research package and publication](https://github.com/ChazY11/medradar/pull/1473) — `ChazY11/medradar`
+- [docs(flagship-002): refresh CONTROL with live flagship status](https://github.com/ChazY11/medradar/pull/1471) — `ChazY11/medradar`
+- [feat(flagship-002): Micra AV2 frontend research package and publication](https://github.com/ChazY11/medradar/pull/1470) — `ChazY11/medradar`
+- [feat(flagship-001): machine evidence gate for docs/data/flagship/&#42;.json](https://github.com/ChazY11/medradar/pull/1425) — `ChazY11/medradar`
+- [feat(flagship-002): Evita V800 frontend research package and publication](https://github.com/ChazY11/medradar/pull/1469) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
