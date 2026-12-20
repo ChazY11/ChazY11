@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [feat(flagship-002): TriClip G4 frontend research package and publication](https://github.com/ChazY11/medradar/pull/1473) — `ChazY11/medradar`
-- [docs(flagship-002): refresh CONTROL with live flagship status](https://github.com/ChazY11/medradar/pull/1471) — `ChazY11/medradar`
-- [feat(flagship-002): Micra AV2 frontend research package and publication](https://github.com/ChazY11/medradar/pull/1470) — `ChazY11/medradar`
-- [feat(flagship-001): machine evidence gate for docs/data/flagship/&#42;.json](https://github.com/ChazY11/medradar/pull/1425) — `ChazY11/medradar`
-- [feat(flagship-002): Evita V800 frontend research package and publication](https://github.com/ChazY11/medradar/pull/1469) — `ChazY11/medradar`
+- [feat(flagship): Micra official product page resolves length/diameter/battery](https://github.com/ChazY11/medradar/pull/1898) — `ChazY11/medradar`
+- [feat(flagship): upgrade Evita/HARMONIC evidence and complete 10/10 images](https://github.com/ChazY11/medradar/pull/1897) — `ChazY11/medradar`
+- [feat(flagship): clean Chinese PDF report layer — clickable evidence links, product covers, page numbers](https://github.com/ChazY11/medradar/pull/1896) — `ChazY11/medradar`
+- [feat(flagship): wire two new official images with accurate captions](https://github.com/ChazY11/medradar/pull/1895) — `ChazY11/medradar`
+- [chore(flagship): readable custom source labels and remaining term cleanup](https://github.com/ChazY11/medradar/pull/1894) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
