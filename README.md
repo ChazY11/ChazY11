@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [feat(flagship): Micra official product page resolves length/diameter/battery](https://github.com/ChazY11/medradar/pull/1898) — `ChazY11/medradar`
-- [feat(flagship): upgrade Evita/HARMONIC evidence and complete 10/10 images](https://github.com/ChazY11/medradar/pull/1897) — `ChazY11/medradar`
-- [feat(flagship): clean Chinese PDF report layer — clickable evidence links, product covers, page numbers](https://github.com/ChazY11/medradar/pull/1896) — `ChazY11/medradar`
-- [feat(flagship): wire two new official images with accurate captions](https://github.com/ChazY11/medradar/pull/1895) — `ChazY11/medradar`
-- [chore(flagship): readable custom source labels and remaining term cleanup](https://github.com/ChazY11/medradar/pull/1894) — `ChazY11/medradar`
+- [docs(showcase-001): clean internal PR/host references from QA](https://github.com/ChazY11/medradar/pull/1941) — `ChazY11/medradar`
+- [feat(scale-001): Dräger Perseus A500 P1 research card](https://github.com/ChazY11/medradar/pull/1940) — `ChazY11/medradar`
+- [fix(flagship): remove remaining visible HTTP 200 / Fetched collector logs](https://github.com/ChazY11/medradar/pull/1929) — `ChazY11/medradar`
+- [ops(backup): allow radar SQLite backup 45 minutes under load](https://github.com/ChazY11/medradar/pull/1938) — `ChazY11/medradar`
+- [feat(scale-001): Evita V600 P1 card with official datasheet](https://github.com/ChazY11/medradar/pull/1939) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
