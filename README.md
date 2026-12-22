@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [docs(showcase-001): clean internal PR/host references from QA](https://github.com/ChazY11/medradar/pull/1941) — `ChazY11/medradar`
-- [feat(scale-001): Dräger Perseus A500 P1 research card](https://github.com/ChazY11/medradar/pull/1940) — `ChazY11/medradar`
-- [fix(flagship): remove remaining visible HTTP 200 / Fetched collector logs](https://github.com/ChazY11/medradar/pull/1929) — `ChazY11/medradar`
-- [ops(backup): allow radar SQLite backup 45 minutes under load](https://github.com/ChazY11/medradar/pull/1938) — `ChazY11/medradar`
-- [feat(scale-001): Evita V600 P1 card with official datasheet](https://github.com/ChazY11/medradar/pull/1939) — `ChazY11/medradar`
+- [feat(flagship): render approved fleet media assets](https://github.com/ChazY11/medradar/pull/2235) — `ChazY11/medradar`
+- [docs(flagship): add fleet 200 media index and verified official images](https://github.com/ChazY11/medradar/pull/2234) — `ChazY11/medradar`
+- [docs(scale-001): add Aplio i800 full 284-page IFU evidence](https://github.com/ChazY11/medradar/pull/2233) — `ChazY11/medradar`
+- [feat(flagship): add official Millipede 088 IFU schematic](https://github.com/ChazY11/medradar/pull/2232) — `ChazY11/medradar`
+- [feat(flagship): add official JADA IFU diagram](https://github.com/ChazY11/medradar/pull/2231) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
