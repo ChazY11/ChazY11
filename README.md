@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [feat(flagship): render approved fleet media assets](https://github.com/ChazY11/medradar/pull/2235) — `ChazY11/medradar`
-- [docs(flagship): add fleet 200 media index and verified official images](https://github.com/ChazY11/medradar/pull/2234) — `ChazY11/medradar`
-- [docs(scale-001): add Aplio i800 full 284-page IFU evidence](https://github.com/ChazY11/medradar/pull/2233) — `ChazY11/medradar`
-- [feat(flagship): add official Millipede 088 IFU schematic](https://github.com/ChazY11/medradar/pull/2232) — `ChazY11/medradar`
-- [feat(flagship): add official JADA IFU diagram](https://github.com/ChazY11/medradar/pull/2231) — `ChazY11/medradar`
+- [feat(flagship): related dossiers by category + multi-image gallery on fleet detail](https://github.com/ChazY11/medradar/pull/2249) — `ChazY11/medradar`
+- [feat(flagship): new Kimi flagships sort on index page 1 before the fleet batch](https://github.com/ChazY11/medradar/pull/2248) — `ChazY11/medradar`
+- [fix(flagship): paint every paginated index card (drop content-visibility skip)](https://github.com/ChazY11/medradar/pull/2247) — `ChazY11/medradar`
+- [feat(flagship): pagination + working fleet categories/sort + report PDFs for new flagships](https://github.com/ChazY11/medradar/pull/2246) — `ChazY11/medradar`
+- [fix(phase2): fleet flagship cards/detail show approved media images instead of placeholder](https://github.com/ChazY11/medradar/pull/2245) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
