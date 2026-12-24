@@ -40,7 +40,7 @@ Open-source intelligence and research infrastructure for medical technology.
 ## GitHub activity
 
 <!-- ACTIVITY:START -->
-**8** public original project repositories · **463** stars across those repositories
+**8** public original project repositories · **462** stars across those repositories
 
 **Primary languages by repository:** Python (4) · JavaScript (2) · PowerShell (1)
 
