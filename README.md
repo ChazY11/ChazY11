@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [feat(flagship): related dossiers by category + multi-image gallery on fleet detail](https://github.com/ChazY11/medradar/pull/2249) — `ChazY11/medradar`
-- [feat(flagship): new Kimi flagships sort on index page 1 before the fleet batch](https://github.com/ChazY11/medradar/pull/2248) — `ChazY11/medradar`
-- [fix(flagship): paint every paginated index card (drop content-visibility skip)](https://github.com/ChazY11/medradar/pull/2247) — `ChazY11/medradar`
-- [feat(flagship): pagination + working fleet categories/sort + report PDFs for new flagships](https://github.com/ChazY11/medradar/pull/2246) — `ChazY11/medradar`
-- [fix(phase2): fleet flagship cards/detail show approved media images instead of placeholder](https://github.com/ChazY11/medradar/pull/2245) — `ChazY11/medradar`
+- [test(event-library): cross-source same recall — two observations, one event, daily still reached](https://github.com/ChazY11/medradar/pull/2269) — `ChazY11/medradar`
+- [fix(intel-audit): classify TransientHttpError/502/503/504 as API errors + 24h outage/recovery simulation](https://github.com/ChazY11/medradar/pull/2268) — `ChazY11/medradar`
+- [ops(warm): record live 2-vCPU throttle in repo (--jobs 2, 4min) to clear deploy drift](https://github.com/ChazY11/medradar/pull/2267) — `ChazY11/medradar`
+- [test(recall): fault and load simulations for the daily recall lane](https://github.com/ChazY11/medradar/pull/2266) — `ChazY11/medradar`
+- [fix(backup): reference backup timeout 45 -&gt; 90 min for the 3.6GB online copy](https://github.com/ChazY11/medradar/pull/2265) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
