@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [fix(sec): trim cash consideration tails from acquisition targets](https://github.com/ChazY11/medradar/pull/2367) — `ChazY11/medradar`
-- [fix(my-radar): show only record keys in safety badges](https://github.com/ChazY11/medradar/pull/2366) — `ChazY11/medradar`
-- [fix(sec): recover companies from ownership-interest descriptions](https://github.com/ChazY11/medradar/pull/2365) — `ChazY11/medradar`
-- [fix(trace): explain event discovery predating observation ledger](https://github.com/ChazY11/medradar/pull/2364) — `ChazY11/medradar`
-- [fix(ops): repair grounded historical SEC acquisition parties](https://github.com/ChazY11/medradar/pull/2363) — `ChazY11/medradar`
+- [fix(ui): render stored brand entities and localize preprint history copy](https://github.com/ChazY11/medradar/pull/2426) — `ChazY11/medradar`
+- [fix(specs): exclude clinical response and outcome tables](https://github.com/ChazY11/medradar/pull/2425) — `ChazY11/medradar`
+- [fix(specs): preserve compound unit denominators](https://github.com/ChazY11/medradar/pull/2424) — `ChazY11/medradar`
+- [fix(answer): count devices honestly, follow scholar expansion in SQL, parse localized lanes](https://github.com/ChazY11/medradar/pull/2423) — `ChazY11/medradar`
+- [fix(specs): withhold dense corrupt islands in mixed clauses](https://github.com/ChazY11/medradar/pull/2422) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
