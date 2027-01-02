@@ -46,11 +46,11 @@ Open-source intelligence and research infrastructure for medical technology.
 
 **Recently updated merged public pull requests**
 
-- [fix(specs): keep molar concentration units case-sensitive](https://github.com/ChazY11/medradar/pull/2427) — `ChazY11/medradar`
-- [fix(ui): render stored brand entities and localize preprint history copy](https://github.com/ChazY11/medradar/pull/2426) — `ChazY11/medradar`
-- [fix(specs): exclude clinical response and outcome tables](https://github.com/ChazY11/medradar/pull/2425) — `ChazY11/medradar`
-- [fix(specs): preserve compound unit denominators](https://github.com/ChazY11/medradar/pull/2424) — `ChazY11/medradar`
-- [fix(answer): count devices honestly, follow scholar expansion in SQL, parse localized lanes](https://github.com/ChazY11/medradar/pull/2423) — `ChazY11/medradar`
+- [fix(warm): keep page caches alive across the nine-minute cadence](https://github.com/ChazY11/medradar/pull/2436) — `ChazY11/medradar`
+- [fix(specs): preserve square and cubic units split by pdftotext](https://github.com/ChazY11/medradar/pull/2435) — `ChazY11/medradar`
+- [fix(warm): refresh ops cache once per worker generation](https://github.com/ChazY11/medradar/pull/2434) — `ChazY11/medradar`
+- [fix(ops): keep two radar backups during emergency disk reclaim](https://github.com/ChazY11/medradar/pull/2433) — `ChazY11/medradar`
+- [fix(specs): reject M -nnn model suffixes after compact cm exponents](https://github.com/ChazY11/medradar/pull/2432) — `ChazY11/medradar`
 
 [Public contribution history](https://github.com/ChazY11) · [All public pull requests](https://github.com/search?q=author%3AChazY11+is%3Apr+is%3Apublic&type=pullrequests)
 <!-- ACTIVITY:END -->
